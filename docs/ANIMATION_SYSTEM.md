@@ -1,0 +1,4 @@
+# Animation and performance
+CSS handles entry, navigation underlines, active controls, reveal and bar charts. IntersectionObserver activates section entrances. React Bits Magnet is sourced from the official TypeScript implementation with reduced movement. See REACT_BITS_LICENSE.md. Do not redistribute the component independently.
+
+Three.js, FullCalendar and the operational workspace load separately. Pollen.tsx draws a single transparent shader canvas on capable fine-pointer devices. Page visibility and intersection pause rendering. Pixel ratio is capped at 1.5. Performance removes the canvas, Balanced uses 70 points, Immersive uses 190. The picture remains when WebGL2 is unavailable. Respect system reduced motion. Test with keyboard, touch, narrow screens and dark mode. The original hero is in client/art and the compressed WebP is in client/public. No frame-rate guarantee has been measured.
